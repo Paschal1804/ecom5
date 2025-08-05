@@ -853,7 +853,12 @@ button {
         .product-rating{
                 flex-direction: column;
                 align-items: center;
-        }       
+        }   
+        .buy-item img {
+                width: 170px;     
+                height: auto;    
+                object-fit: cover; 
+                }
 
 }
 
@@ -888,5 +893,10 @@ button {
         .body3{
                 overflow: hidden;
         }
-   
+        .buy-item img {
+                width: 120px;     
+                height: auto;    
+                object-fit: cover; 
+                }
+
 }
